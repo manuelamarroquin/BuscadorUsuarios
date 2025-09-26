@@ -9,6 +9,10 @@ export default function Login() {
   const handleSubmit = (e) => {
     e.preventDefault()
     login(username, password)
+
+    setTimeout(() => {
+      setLoading(false)
+    }, 1000)
   }
 
 

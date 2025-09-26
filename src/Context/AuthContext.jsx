@@ -16,6 +16,11 @@ export function AuthProvider({ children }) {
       setUser({ username: 'admin' })
       toast.success('Login exitoso!')
       navigate('/usuarios')
+
+      setTimeout(() => {
+        navigate('/usuarios')
+      }, 1000)
+      
     } else {
       toast.error('Credenciales incorrectas')
     }
